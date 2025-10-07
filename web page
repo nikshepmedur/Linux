@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Tutorial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f6fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #0056a6;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0078d7;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #0078d7;
+            color: white;
+            padding: 10px;
+            font-size: 1.2em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Welcome to Linux Tutorial
+    </header>
+
+    <section>
+        <h2>About Linux</h2>
+        <p>
+            Linux is an open-source operating system based on Unix. It was created by Linus Torvalds in 1991 
+            and has become one of the most widely used systems in the world. 
+            It is known for its stability, security, and flexibility. 
+            Many servers, developers, and organizations use Linux for daily operations.
+        </p>
+
+        <p>
+            Linux supports a variety of distributions (distros) such as Ubuntu, Fedora, CentOS, Debian, and Arch Linux.
+            Each distribution provides different interfaces and tools, but the core remains the same — the Linux kernel.
+        </p>
+
+        <h2>Useful Linux Commands</h2>
+
+        <table>
+            <tr>
+                <th>Command</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td><code>ls</code></td>
+                <td>Lists files and directories in the current directory.</td>
+            </tr>
+            <tr>
+                <td><code>pwd</code></td>
+                <td>Displays the current working directory path.</td>
+            </tr>
+            <tr>
+                <td><code>cd</code></td>
+                <td>Changes the current working directory.</td>
+            </tr>
+            <tr>
+                <td><code>mkdir</code></td>
+                <td>Creates a new directory.</td>
+            </tr>
+            <tr>
+                <td><code>rm</code></td>
+                <td>Removes files or directories.</td>
+            </tr>
+            <tr>
+                <td><code>cp</code></td>
+                <td>Copies files or directories from one location to another.</td>
+            </tr>
+            <tr>
+                <td><code>mv</code></td>
+                <td>Moves or renames files and directories.</td>
+            </tr>
+            <tr>
+                <td><code>cat</code></td>
+                <td>Displays the contents of a file.</td>
+            </tr>
+            <tr>
+                <td><code>chmod</code></td>
+                <td>Changes file permissions.</td>
+            </tr>
+            <tr>
+                <td><code>top</code></td>
+                <td>Displays running processes and system performance.</td>
+            </tr>
+        </table>
+    </section>
+
+    <footer>
+        Thank you for visiting the Linux Tutorial!
+    </footer>
+
+</body>
+</html>
